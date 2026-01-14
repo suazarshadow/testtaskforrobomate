@@ -1,0 +1,10 @@
+# Credentials
+.env
+*.txt
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Data/Reports
+*.csv
