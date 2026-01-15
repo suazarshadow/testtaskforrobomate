@@ -10,8 +10,8 @@ load_dotenv()
 
 AIRTABLE_TOKEN = os.getenv('AIRTABLE_TOKEN')
 BASE_ID = os.getenv('BASE_ID')
-ORDER_TABLE = 'Order'  
-EMPLOYEES_TABLE = 'emplopyee'
+ORDER_TABLE = 'Orders'  
+EMPLOYEES_TABLE = 'Employees'
 
 
 
@@ -84,7 +84,7 @@ def generate_report():
         rec_id = val[0] if isinstance(val, list) else val
         return name_map.get(rec_id, "Unknown Consultant")
 
-    df_orders['consultant_name'] = df_orders['emplyeeID'].apply(get_real_name)
+    df_orders['consultant_name'] = df_orders['employeeId'].apply(get_real_name)
 
     # 5. Calculate Metrics
     # Metric A: New Requests
